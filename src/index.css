@@ -6,12 +6,12 @@ body {
   margin: 0;
   font-family: Arial, sans-serif;
   font-size: 15px;
-  color: #20252b;
-  background: #f3f4f6;
+  color: #253241;
+  background: #f1f5f9;
 }
 
 header, footer {
-  background: #24364b;
+  background: #304b63;
   color: white;
   text-align: center;
   padding: 14px;
@@ -20,6 +20,13 @@ header, footer {
 h1 {
   margin: 0;
   font-size: 24px;
+}
+
+footer {
+  background: #e2e8f0;
+  color: #475569;
+  border-top: 1px solid #cbd5e1;
+  font-size: 13px;
 }
 
 footer p {
@@ -36,11 +43,13 @@ main {
   background: white;
   padding: 16px;
   margin-bottom: 14px;
-  border: 1px solid #d4d8de;
-  border-radius: 6px;
+  border: 1px solid #d7e0e8;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(30, 41, 59, 0.05);
 }
 
 h2 {
+  color: #304b63;
   font-size: 20px;
   margin: 0 0 12px;
 }
@@ -57,8 +66,8 @@ h2 {
 input[type="text"], input[type="email"], select, textarea {
   width: 100%;
   padding: 7px;
-  border: 1px solid #858d96;
-  border-radius: 4px;
+  border: 1px solid #8797a7;
+  border-radius: 6px;
   font: inherit;
   background: white;
   color: inherit;
@@ -77,8 +86,8 @@ small, .progress {
   margin: 0 0 12px;
   padding: 8px 12px 12px;
   min-width: 0;
-  border: 1px solid #b9c0c8;
-  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
 }
 
 .question-card:last-child, .question-card .field {
@@ -101,10 +110,10 @@ legend {
 }
 
 button {
-  background: #24364b;
+  background: #304b63;
   color: white;
   border: 0;
-  border-radius: 4px;
+  border-radius: 6px;
   padding: 8px 14px;
   font: inherit;
   cursor: pointer;
