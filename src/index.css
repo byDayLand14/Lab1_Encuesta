@@ -73,7 +73,7 @@ small, .progress {
   font-size: 13px;
 }
 
-.question {
+.question-card {
   margin: 0 0 12px;
   padding: 8px 12px 12px;
   min-width: 0;
@@ -81,7 +81,7 @@ small, .progress {
   border-radius: 4px;
 }
 
-.question:last-child, .question .field {
+.question-card:last-child, .question-card .field {
   margin-bottom: 0;
 }
 
@@ -93,7 +93,7 @@ legend {
   margin: 0 0 8px;
 }
 
-.option {
+.option, .choice-option {
   display: flex;
   align-items: center;
   gap: 6px;

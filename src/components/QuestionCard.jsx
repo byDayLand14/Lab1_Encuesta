@@ -1,11 +1,9 @@
 const formatProgress = (number, total) => `Pregunta ${number} de ${total}`;
 
 const QuestionCard = ({ question, number, total, children }) => (
-  <fieldset className="question" aria-describedby={`progress-${question.id}`}>
-    <legend>{question.text}</legend>
-    <p className="progress" id={`progress-${question.id}`}>
-      {formatProgress(number, total)}{question.required ? ' · Obligatoria' : ''}
-    </p>
+  <fieldset className="question-card" aria-describedby={`question-${question.id}-progress`}>
+    <legend>{question.text}{question.required ? " *" : ""}</legend>
+    <p className="progress" id={`question-${question.id}-progress`}>{formatProgress(number, total)}</p>
     {children}
   </fieldset>
 );
