@@ -1,6 +1,6 @@
 const Footer = () => (
   <footer>
-    <p>Laboratorio 1</p>
+    <p>Encuesta de la clase</p>
   </footer>
 );
 
