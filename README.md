@@ -1,0 +1,18 @@
+# Encuesta de la clase
+
+Laboratorio 1 de Programación Integrativa de Componentes Web. Interfaz de registro, preguntas y administración realizada con React y Vite. Los datos de prueba están en `src/data/questions.js` y los componentes se encuentran en `src/components`.
+
+## Cómo ejecutar
+
+Con Node.js 22 instalado, abrir una terminal en la carpeta del proyecto y ejecutar:
+
+```bash
+npm install
+npm run dev
+```
+
+Abrir la dirección que aparece en la terminal.
+
+## Uso de IA
+
+Se utilizó ChatGPT para generar la estructura inicial del proyecto, los ocho componentes de React, la composición con props y children, y los estilos básicos siguiendo el enunciado del laboratorio. Se conservaron las preguntas originales del archivo entregado por el docente. La interfaz no incluye estado ni eventos.

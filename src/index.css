@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  color: #20252b;
+  background: #f3f4f6;
+}
+
+header, footer {
+  background: #24364b;
+  color: white;
+  text-align: center;
+  padding: 14px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+footer p {
+  margin: 0;
+}
+
+main {
+  max-width: 800px;
+  margin: 16px auto;
+  padding: 0 12px;
+}
+
+.panel {
+  background: white;
+  padding: 16px;
+  margin-bottom: 14px;
+  border: 1px solid #d4d8de;
+  border-radius: 6px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.field {
+  margin-bottom: 10px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+input[type="text"], input[type="email"], select, textarea {
+  width: 100%;
+  padding: 7px;
+  border: 1px solid #858d96;
+  border-radius: 4px;
+  font: inherit;
+  background: white;
+  color: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+small, .progress {
+  color: #4b5563;
+  font-size: 13px;
+}
+
+.question {
+  margin: 0 0 12px;
+  padding: 8px 12px 12px;
+  min-width: 0;
+  border: 1px solid #b9c0c8;
+  border-radius: 4px;
+}
+
+.question:last-child, .question .field {
+  margin-bottom: 0;
+}
+
+legend {
+  font-weight: bold;
+}
+
+.progress {
+  margin: 0 0 8px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 5px 0;
+}
+
+button {
+  background: #24364b;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid #275c9a;
+  outline-offset: 2px;
+}
