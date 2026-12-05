@@ -22,3 +22,5 @@ Para la sección 03-08 del Laboratorio 2 se utilizó ChatGPT como apoyo para inc
 Para la sección 03-09 se utilizó ChatGPT como apoyo para guardar las respuestas con useState, calcular el progreso y borrar las respuestas.
 
 Para la sección 03-10 se utilizó ChatGPT como apoyo para ajustar la comunicación entre App y los componentes de las preguntas mediante las props checked, value y onAnswer.
+
+Para la sección 03-11 se utilizó ChatGPT como apoyo para adaptar Panel con useId y mantener la relación entre cada sección y su título.

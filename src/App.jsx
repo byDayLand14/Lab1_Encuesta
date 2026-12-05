@@ -25,11 +25,11 @@ const App = () => {
     <>
       <Header answered={answered} total={questions.length} />
       <main>
-        <Panel id="register" title="Registro">
+        <Panel title="Registro">
           <RegisterForm />
         </Panel>
 
-        <Panel id="survey" title="Preguntas">
+        <Panel title="Preguntas">
           <QuestionCard question={questions[0]} number={1} total={questions.length}>
             <ChoiceOption questionId={questions[0].id} option={questions[0].options[0]} checked={answers[questions[0].id] === questions[0].options[0].value} onAnswer={handleAnswer} />
             <ChoiceOption questionId={questions[0].id} option={questions[0].options[1]} checked={answers[questions[0].id] === questions[0].options[1].value} onAnswer={handleAnswer} />
@@ -46,7 +46,7 @@ const App = () => {
           <button type="button" onClick={handleClear} disabled={answered === 0}>Borrar mis respuestas</button>
         </Panel>
 
-        <Panel id="admin" title="Administración">
+        <Panel title="Administración">
           <AdminQuestionForm />
         </Panel>
       </main>
