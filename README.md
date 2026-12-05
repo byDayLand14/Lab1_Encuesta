@@ -13,6 +13,16 @@ npm run dev
 
 Abrir la dirección que aparece en la terminal.
 
+## 03-12: Reconciliación de React
+
+Para comprobar los cambios en el DOM, ejecutar la encuesta y abrir la pestaña Elements de las herramientas del navegador.
+
+- Seleccionar una opción de la primera pregunta y observar el contador del encabezado.
+- Cambiar la opción de esa misma pregunta y comprobar que el contador no aumenta.
+- Escribir una respuesta y pulsar «Borrar mis respuestas» para observar los cambios en los campos y en el contador.
+
+React vuelve a renderizar los componentes a partir del estado actualizado de App y aplica al DOM los cambios necesarios. No necesita reconstruir toda la página. Al responder, se espera que se actualicen los campos correspondientes, el contador cuando cambie el número de respuestas y el estado del botón de borrado. La comprobación visual queda pendiente de realizar en el navegador.
+
 ## Uso de IA
 
 Se utilizó ChatGPT para generar la estructura inicial del proyecto, los ocho componentes de React, la composición con props y children, y los estilos básicos siguiendo el enunciado del laboratorio. Se conservaron las preguntas originales del archivo entregado por el docente. La interfaz del Laboratorio 1 no incluía estado ni eventos.
@@ -24,3 +34,5 @@ Para la sección 03-09 se utilizó ChatGPT como apoyo para guardar las respuesta
 Para la sección 03-10 se utilizó ChatGPT como apoyo para ajustar la comunicación entre App y los componentes de las preguntas mediante las props checked, value y onAnswer.
 
 Para la sección 03-11 se utilizó ChatGPT como apoyo para adaptar Panel con useId y mantener la relación entre cada sección y su título.
+
+Para la sección 03-12 se utilizó ChatGPT como apoyo para documentar los pasos de comprobación de la reconciliación.
