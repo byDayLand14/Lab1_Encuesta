@@ -15,4 +15,6 @@ Abrir la dirección que aparece en la terminal.
 
 ## Uso de IA
 
-Se utilizó ChatGPT para generar la estructura inicial del proyecto, los ocho componentes de React, la composición con props y children, y los estilos básicos siguiendo el enunciado del laboratorio. Se conservaron las preguntas originales del archivo entregado por el docente. La interfaz no incluye estado ni eventos.
+Se utilizó ChatGPT para generar la estructura inicial del proyecto, los ocho componentes de React, la composición con props y children, y los estilos básicos siguiendo el enunciado del laboratorio. Se conservaron las preguntas originales del archivo entregado por el docente. La interfaz del Laboratorio 1 no incluía estado ni eventos.
+
+Para la sección 03-08 del Laboratorio 2 se utilizó ChatGPT como apoyo para incorporar los manejadores de eventos de las preguntas y del botón de borrado.
