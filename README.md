@@ -1,6 +1,6 @@
 # Encuesta de la clase
 
-Laboratorio 1 de Programación Integrativa de Componentes Web. Interfaz de registro, preguntas y administración realizada con React y Vite. Los datos de prueba están en `src/data/questions.js` y los componentes se encuentran en `src/components`.
+Laboratorios 1 y 2 de Programación Integrativa de Componentes Web. Interfaz de registro, preguntas y administración realizada con React y Vite. Los datos de prueba están en `src/data/questions.js` y los componentes se encuentran en `src/components`.
 
 ## Cómo ejecutar
 
@@ -23,6 +23,22 @@ Para comprobar los cambios en el DOM, ejecutar la encuesta y abrir la pestaña E
 
 React vuelve a renderizar los componentes a partir del estado actualizado de App y aplica al DOM los cambios necesarios. No necesita reconstruir toda la página. Al responder, se espera que se actualicen los campos correspondientes, el contador cuando cambie el número de respuestas y el estado del botón de borrado. La comprobación visual queda pendiente de realizar en el navegador.
 
+## 03-13: React Developer Tools
+
+- Instalar la extensión React Developer Tools en el navegador.
+- Abrir la encuesta, responder las tres preguntas y seleccionar App en la pestaña Components.
+- Desplegar State para ver el objeto answers y seleccionar una ChoiceOption para revisar sus props checked y onAnswer.
+- Distinguir el componente que contiene a otro en el árbol del componente que lo creó (rendered by). En la encuesta, App crea las opciones que pasan como children a QuestionCard.
+
+Antes de entregar, comprobar que la consola no muestra errores ni avisos y ejecutar:
+
+```bash
+npm run lint
+npm run build
+```
+
+Las comprobaciones en el navegador, las capturas y la ejecución de los comandos quedan pendientes.
+
 ## Uso de IA
 
 Se utilizó ChatGPT para generar la estructura inicial del proyecto, los ocho componentes de React, la composición con props y children, y los estilos básicos siguiendo el enunciado del laboratorio. Se conservaron las preguntas originales del archivo entregado por el docente. La interfaz del Laboratorio 1 no incluía estado ni eventos.
@@ -36,3 +52,5 @@ Para la sección 03-10 se utilizó ChatGPT como apoyo para ajustar la comunicaci
 Para la sección 03-11 se utilizó ChatGPT como apoyo para adaptar Panel con useId y mantener la relación entre cada sección y su título.
 
 Para la sección 03-12 se utilizó ChatGPT como apoyo para documentar los pasos de comprobación de la reconciliación.
+
+Para la sección 03-13 se utilizó ChatGPT como apoyo para documentar la revisión con React DevTools y configurar ESLint para la comprobación final del laboratorio.
