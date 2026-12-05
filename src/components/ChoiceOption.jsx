@@ -1,6 +1,6 @@
-const ChoiceOption = ({ questionId, option, answer, onChange }) => {
+const ChoiceOption = ({ questionId, option, checked, onAnswer }) => {
   const handleChange = (event) => {
-    onChange(questionId, event.target.value);
+    onAnswer(questionId, event.target.value);
   };
 
   return (
@@ -10,7 +10,7 @@ const ChoiceOption = ({ questionId, option, answer, onChange }) => {
         id={`question-${questionId}-${option.value}`}
         name={`question-${questionId}`}
         value={option.value}
-        checked={answer === option.value}
+        checked={checked}
         onChange={handleChange}
       />
       {option.label}

@@ -20,3 +20,5 @@ Se utilizó ChatGPT para generar la estructura inicial del proyecto, los ocho co
 Para la sección 03-08 del Laboratorio 2 se utilizó ChatGPT como apoyo para incorporar los manejadores de eventos de las preguntas y del botón de borrado.
 
 Para la sección 03-09 se utilizó ChatGPT como apoyo para guardar las respuestas con useState, calcular el progreso y borrar las respuestas.
+
+Para la sección 03-10 se utilizó ChatGPT como apoyo para ajustar la comunicación entre App y los componentes de las preguntas mediante las props checked, value y onAnswer.
