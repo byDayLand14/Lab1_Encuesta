@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import Panel from './components/Panel.jsx';
@@ -9,13 +10,20 @@ import AdminQuestionForm from './components/AdminQuestionForm.jsx';
 import questions from './data/questions.js';
 
 const App = () => {
+  const [answers, setAnswers] = useState({});
+  const answered = Object.values(answers).filter((answer) => answer.trim() !== '').length;
+
+  const handleChange = (questionId, value) => {
+    setAnswers((prev) => ({ ...prev, [questionId]: value }));
+  };
+
   const handleClear = () => {
-    console.log('Borrar mis respuestas');
+    setAnswers({});
   };
 
   return (
     <>
-      <Header />
+      <Header answered={answered} total={questions.length} />
       <main>
         <Panel id="register" title="Registro">
           <RegisterForm />
@@ -23,19 +31,19 @@ const App = () => {
 
         <Panel id="survey" title="Preguntas">
           <QuestionCard question={questions[0]} number={1} total={questions.length}>
-            <ChoiceOption questionId={questions[0].id} option={questions[0].options[0]} />
-            <ChoiceOption questionId={questions[0].id} option={questions[0].options[1]} />
-            <ChoiceOption questionId={questions[0].id} option={questions[0].options[2]} />
+            <ChoiceOption questionId={questions[0].id} option={questions[0].options[0]} answer={answers[questions[0].id] ?? ''} onChange={handleChange} />
+            <ChoiceOption questionId={questions[0].id} option={questions[0].options[1]} answer={answers[questions[0].id] ?? ''} onChange={handleChange} />
+            <ChoiceOption questionId={questions[0].id} option={questions[0].options[2]} answer={answers[questions[0].id] ?? ''} onChange={handleChange} />
           </QuestionCard>
           <QuestionCard question={questions[1]} number={2} total={questions.length}>
-            <ChoiceOption questionId={questions[1].id} option={questions[1].options[0]} />
-            <ChoiceOption questionId={questions[1].id} option={questions[1].options[1]} />
-            <ChoiceOption questionId={questions[1].id} option={questions[1].options[2]} />
+            <ChoiceOption questionId={questions[1].id} option={questions[1].options[0]} answer={answers[questions[1].id] ?? ''} onChange={handleChange} />
+            <ChoiceOption questionId={questions[1].id} option={questions[1].options[1]} answer={answers[questions[1].id] ?? ''} onChange={handleChange} />
+            <ChoiceOption questionId={questions[1].id} option={questions[1].options[2]} answer={answers[questions[1].id] ?? ''} onChange={handleChange} />
           </QuestionCard>
           <QuestionCard question={questions[2]} number={3} total={questions.length}>
-            <TextAnswer questionId={questions[2].id} />
+            <TextAnswer questionId={questions[2].id} answer={answers[questions[2].id] ?? ''} onChange={handleChange} />
           </QuestionCard>
-          <button type="button" onClick={handleClear}>Borrar mis respuestas</button>
+          <button type="button" onClick={handleClear} disabled={answered === 0}>Borrar mis respuestas</button>
         </Panel>
 
         <Panel id="admin" title="Administración">
